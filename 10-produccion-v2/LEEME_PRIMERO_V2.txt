@@ -1,0 +1,1 @@
+Paquete local: COTE_BIBLIOTECA_SECUENCIAS_V2.zip. Extraer y conservar carpetas. Ejecutar 01_ILLUSTRATOR/GENERAR_09_SECUENCIAS_V2.jsx en Illustrator; luego ejecutar 02_AFTER_EFFECTS/ARMAR_MASTER_110S_V2.jsx en After Effects. El ZIP contiene los medios protegidos para el trabajo local; no subirlos a este repositorio público.
