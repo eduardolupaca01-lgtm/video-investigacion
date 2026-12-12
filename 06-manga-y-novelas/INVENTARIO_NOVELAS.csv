@@ -1,0 +1,36 @@
+seccion,volumen,tipo,paginas,archivo_ordenado,archivo_original,nota
+01_PRIMER_ANO,01,novela,310,01_PRIMER_ANO/A1_V01.pdf,Yōkoso Jitsuryoku Shijō Shugi vol 1.pdf,Presentación de la Clase D y del sistema de puntos
+01_PRIMER_ANO,02,novela,296,01_PRIMER_ANO/A1_V02.pdf,Yōkoso Jitsuryoku Shijō Shugi vol 2.pdf,Caso Sudō y primeras lecciones sobre pruebas y cooperación
+01_PRIMER_ANO,03,novela,292,01_PRIMER_ANO/A1_V03.pdf,Yōkoso Jitsuryoku Shijō Shugi vol 3.pdf,Primer examen de supervivencia en la isla
+01_PRIMER_ANO,04,novela,272,01_PRIMER_ANO/A1_V04.pdf,Yōkoso Jitsuryoku Shijō Shugi vol 4.pdf,Prueba del zodíaco durante el crucero
+01_PRIMER_ANO,04.5,novela,306,01_PRIMER_ANO/A1_V04_5.pdf,Yōkoso Jitsuryoku Shijō Shugi vol 4.5.pdf,Vacaciones y vínculos entre estudiantes
+01_PRIMER_ANO,05,novela,289,01_PRIMER_ANO/A1_V05.pdf,Yōkoso Jitsuryoku Shijō Shugi vol 5.pdf,Festival deportivo
+01_PRIMER_ANO,06,novela,345,01_PRIMER_ANO/A1_V06.pdf,Yōkoso Jitsuryoku Shijō Shugi Vol 6.pdf,Paper Shuffle y conflictos de confianza
+01_PRIMER_ANO,07,novela,334,01_PRIMER_ANO/A1_V07.pdf,Yōkoso Jitsuryoku Shijō Shugi vol 7.pdf,Conflicto con Ryūen y desenlace de la azotea
+01_PRIMER_ANO,07.5,novela,262,01_PRIMER_ANO/A1_V07_5.pdf,Yōkoso Jitsuryoku Shijō Shugi vol 7.5.pdf,"Invierno, vínculos emocionales y citas"
+01_PRIMER_ANO,08,novela,264,01_PRIMER_ANO/A1_V08.pdf,Yōkoso Jitsuryoku Shijō Shugi vol 8.pdf,Campamento de entrenamiento mixto
+01_PRIMER_ANO,09,novela,249,01_PRIMER_ANO/A1_V09.pdf,Yōkoso Jitsuryoku Shijō Shugi vol 9.pdf,Pasado y crisis de Ichinose
+01_PRIMER_ANO,10,novela,290,01_PRIMER_ANO/A1_V10.pdf,Yōkoso Jitsuryoku Shijō Shugi vol 10.pdf,"Votaciones, expulsión y tensiones entre líderes"
+01_PRIMER_ANO,11.5,novela,335,01_PRIMER_ANO/A1_V11_5.pdf,Yōkoso Jitsuryoku Shijō Shugi vol 11.5.pdf,Graduación y cierre del primer año
+01_PRIMER_ANO,11.75,relato extra,37,01_PRIMER_ANO/A1_V11_75_EXTRA.pdf,CoTE_Vol 11.75_Reversi_Blog.pdf,Tres historias cortas posteriores al primer año
+02_SEGUNDO_ANO,01,novela,361,02_SEGUNDO_ANO/A2_V01.pdf,CoTE_Vol 12(V1-2do)_Reversi_Blog.pdf,Nuevos estudiantes y comienzo del segundo año
+02_SEGUNDO_ANO,01.05,relato extra,25,02_SEGUNDO_ANO/A2_V01_05_EXTRA.pdf,CoTE_Vol 12.05(V1.05-2do)_Reversi_Blog.pdf,Historia corta: subasta de asientos
+02_SEGUNDO_ANO,02,novela,325,02_SEGUNDO_ANO/A2_V02.pdf,CoTE_Vol 13(V2-2do)_Reversi_Blog.pdf,Señales de la Habitación Blanca y preparativos
+02_SEGUNDO_ANO,03,novela,354,02_SEGUNDO_ANO/A2_V03.pdf,CoTE_Vol 14(V3-2do)_Reversi_Blog.pdf,Comienzo del examen de la isla deshabitada
+02_SEGUNDO_ANO,04,novela,352,02_SEGUNDO_ANO/A2_V04.pdf,CoTE_Vol 15(V4-2do)_Reversi_Blog.pdf,Desenlace del examen insular
+02_SEGUNDO_ANO,04.5,novela,343,02_SEGUNDO_ANO/A2_V04_5.pdf,CoTE_Vol 15.5(V4.5-2do)_Reversi_Blog.pdf,Vacaciones tras el examen insular
+02_SEGUNDO_ANO,05,novela,317,02_SEGUNDO_ANO/A2_V05.pdf,CoTE_Vol 16(V5-2do)_Reversi_Blog.pdf,Examen de votación unánime y consecuencias
+02_SEGUNDO_ANO,06,novela,339,02_SEGUNDO_ANO/A2_V06.pdf,CoTE_Vol 17(V6-2do)_Reversi_Blog.pdf,Secuelas emocionales y festival deportivo
+02_SEGUNDO_ANO,07,novela,351,02_SEGUNDO_ANO/A2_V07.pdf,CoTE_Vol 18(V7-2do)_Reversi_Blog.pdf,Festival cultural
+02_SEGUNDO_ANO,08,novela,341,02_SEGUNDO_ANO/A2_V08.pdf,CoTE_Vol 19(V8-2do)_Reversi_Blog.pdf,Viaje escolar y tensiones personales
+02_SEGUNDO_ANO,09,novela,342,02_SEGUNDO_ANO/A2_V09.pdf,CoTE_Vol 20(V9-2do)_Reversi_Blog.pdf,Cambios de Ichinose y política estudiantil
+02_SEGUNDO_ANO,09.75,relato extra,17,02_SEGUNDO_ANO/A2_V09_75_EXTRA.pdf,CoTE_Vol_20.75(V9.75-2do)_Reversi_Blog.pdf,Historias cortas tras las vacaciones de invierno
+02_SEGUNDO_ANO,10,novela,339,02_SEGUNDO_ANO/A2_V10.pdf,CoTE_Vol 21(V10-2do)_Reversi_Blog.pdf,Prueba de supervivencia y eliminación
+02_SEGUNDO_ANO,10.25,relato extra,15,02_SEGUNDO_ANO/A2_V10_25_EXTRA.pdf,CoTE_Vol_21.25(V10.25-2do)_Reversi_Blog.pdf,Historia corta posterior al examen
+02_SEGUNDO_ANO,12,novela,325,02_SEGUNDO_ANO/A2_V12.pdf,CoTE_Vol 23(V12-2do)_Reversi_Blog.pdf,Examen especial de fin del segundo año
+02_SEGUNDO_ANO,12.5,novela,304,02_SEGUNDO_ANO/A2_V12_5.pdf,CoTE_Vol 23.5(V12.5-2do)_Reversi_Blog.pdf,Consecuencias y transición al tercer año
+03_TERCER_ANO,01,novela,326,03_TERCER_ANO/A3_V01.pdf,CoTE_Vol 24(V1-3er)_Reversi_Blog.pdf,Comienzo del último año: nuevas alineaciones
+03_TERCER_ANO,02,novela,338,03_TERCER_ANO/A3_V02.pdf,CoTE_Vol 25(V2-3er)_Reversi_Blog.pdf,Exámenes y nuevas decisiones
+03_TERCER_ANO,03,novela,363,03_TERCER_ANO/A3_V03.pdf,CoTE_Vol 26(V3-3er)_Reversi_Blog.pdf,Juego de supervivencia en la isla
+03_TERCER_ANO,04,novela,373,03_TERCER_ANO/A3_V04.pdf,CoTE_Vol 27(V4-3er)_Reversi_Blog.pdf,"Recolección de fichas, expulsiones y elecciones personales"
+00_PRECUELA_LEER_TRAS_A2_V08,00,precuela,325,00_PRECUELA_LEER_TRAS_A2_V08/VOLUMEN_0_PRECUELA.pdf,CoTE_Vol 0_Reversi_Blog.pdf,"Origen de la Habitación Blanca; leer preferiblemente tras 2º año, volumen 8"

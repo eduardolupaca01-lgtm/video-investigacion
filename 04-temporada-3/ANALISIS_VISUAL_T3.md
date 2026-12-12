@@ -2,6 +2,8 @@
 
 **Estado:** 13/13 episodios recibidos y primera revisión visual completada.  
 **Duración técnica total:** 5 h 07 min 42 s aproximadamente.  
+**Reconfirmación del episodio 03 (12 de diciembre de 2026):** el archivo reenviado Elite3-03.mp4 coincide con la ficha ya registrada: duración aproximada de 23:40, resolución 1920×1080, 23.976 fps, H.264 y audio AAC. La comprobación visual vuelve a mostrar el aula, la sala del consejo estudiantil, una pantalla de juego, conversaciones al atardecer y escenas interiores/nocturnas. Se conserva el índice existente del episodio 03 sin duplicar ventanas.
+
 **Objetivo:** identificar escenas, recursos gráficos, personajes y momentos visuales que puedan servir más adelante. **Todavía no se decide el guion ni el montaje de la infografía.**
 
 ## 1. Material recibido y comprobación técnica
