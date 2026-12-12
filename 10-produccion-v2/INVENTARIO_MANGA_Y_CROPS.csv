@@ -1,3 +1,27 @@
-ARCHIVO;FUENTE;PAGINA_O_TIMECODE
-M01-M25;PDFs de manga proporcionados por el usuario;Páginas indicadas en el inventario local del paquete V2
-S03_TELEFONO_PANTALLA_REAL.jpg;Elites1 - 01.mp4;08:28-08:33
+ARCHIVO;FUENTE;PAGINA;CONTENIDO
+M01_AYANOKOJI_DESPERTAR.jpg;Youkoso 01-04.pdf;4;Ayanokoji despierta / panel superior
+M02_AYANOKOJI_CORBATA.jpg;Youkoso 01-04.pdf;4;Detalle de corbata y manos
+M03_HORIKITA_PERFIL.jpg;Youkoso 01-04.pdf;7;Primer plano de Horikita
+M04_HORIKITA_AYANOKOJI.jpg;Youkoso 01-04.pdf;10;Horikita y Ayanokoji
+M05_AYANOKOJI_PRIMER_PLANO.jpg;Youkoso 01-04.pdf;10;Primer plano de Ayanokoji
+M06_BUS_Y_ESCOLAR.jpg;Youkoso 01-04.pdf;16;Llegada y transporte escolar
+M07_HORIKITA_CONVERSACION.jpg;Youkoso 01-04.pdf;22;Conversación Horikita-Ayanokoji
+M08_CONVERSACION_CLASE.jpg;Youkoso 01-04.pdf;28;Interacción en entorno escolar
+M09_SUDO_CONFLICTO.jpg;Youkoso 01-04.pdf;34;Sudo y conflicto
+M10_SUDO_ENFRENTAMIENTO.jpg;Youkoso 01-04.pdf;37;Confrontación entre estudiantes
+M11_HORIKITA_DIALOGO.jpg;Youkoso 05-09.pdf;20;Conversación Ayanokoji-Horikita
+M12_REUNION_PERSONAJES.jpg;Youkoso 10-14.pdf;26;Reunión entre personajes
+M13_CONFLICTO_ESTUDIANTES.jpg;Youkoso 15-18.pdf;44;Conflicto entre estudiantes
+M14_EXAMEN_ISLA.jpg;Youkoso 19-22.pdf;41;Campo y examen de isla
+M15_BUS_ARRIVAL_PANEL.jpg;Youkoso 01-04.pdf;16;Panel individual de llegada en autobús
+M16_HORIKITA_FACE_PANEL.jpg;Youkoso 01-04.pdf;7;Primer plano individual de Horikita
+M17_HORIKITA_THREAT_PANEL.jpg;Youkoso 01-04.pdf;10;Panel de Horikita despertando a Ayanokoji
+M18_AYANOKOJI_CLOSE_PANEL.jpg;Youkoso 01-04.pdf;10;Panel inferior de Ayanokoji
+M19_HORIKITA_CLASSROOM_PANEL.jpg;Youkoso 01-04.pdf;22;Panel grande de Horikita en conversación
+M20_AYANOKOJI_CONVERSATION_PANEL.jpg;Youkoso 01-04.pdf;22;Panel de Ayanokoji y Horikita
+M21_SUDO_CONFLICT_PANEL.jpg;Youkoso 01-04.pdf;34;Panel superior de conflicto con Sudo
+M22_SUDO_CONFRONTATION_PANEL.jpg;Youkoso 01-04.pdf;37;Panel individual de confrontación
+M23_AYANOKOJI_HORIKITA_PANEL.jpg;Youkoso 05-09.pdf;20;Panel inferior de conversación Ayanokoji-Horikita
+M24_ISLAND_EXAM_PANEL.jpg;Youkoso 19-22.pdf;41;Panel de campo de maíz durante examen en isla
+M25_GROUP_CLASS_PANEL.jpg;Youkoso 10-14.pdf;26;Panel de grupo y discusión escolar
+S03_TELEFONO_PANTALLA_REAL.jpg;Elites1 - 01.mp4;08:28-08:33;Recorte del display real del teléfono
