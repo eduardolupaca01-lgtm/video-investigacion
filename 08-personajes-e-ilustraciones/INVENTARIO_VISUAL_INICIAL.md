@@ -59,23 +59,54 @@ No redibujar ni deformar el logo. Si el archivo tiene fondo negro o no es transp
 - Página oficial de personajes, temporada 1: https://you-zitsu.com/1st/character/
 - Render de personaje en el sitio de la temporada 4: https://you-zitsu.com/assets/character/c/2d2.webp
 
-## 4. Personajes pendientes de recibir/seleccionar
+## 4. Kikyo Kushida — personaje de apoyo (material recibido)
 
-Para completar el elenco principal de cuatro personajes:
-- **Kikyo Kushida:** relaciones sociales, apariencia pública y tensiones dentro de la Clase D. Hoja oficial de temporada 1: https://you-zitsu.com/1st/assets/character/3.png
-- **Kakeru Ryuen:** rival y líder de la Clase C; representa el uso de la intimidación y las estrategias agresivas. Hoja oficial de temporada 1: https://you-zitsu.com/1st/assets/character/41.png
+**Función narrativa:** mostrar el contraste entre su imagen pública amable y la personalidad que Ayanokōji descubre. Evitar resumirla como “solo una villana”: la infografía debe explicar la máscara social y la tensión con Horikita.
 
-Se puede añadir **Kei Karuizawa** como aparición breve opcional si la selección final de escenas lo requiere; no es imprescindible para la primera versión.
+### Archivos recibidos del usuario
+| Archivo | Evaluación inicial | Decisión |
+|---|---|---|
+| `images (8).jpg` | Retrato/ilustración de Kushida; origen no confirmado | Referencia secundaria |
+| `Kushida.Kikyou.600.2257130.jpg` | Ilustración de Kushida; origen no confirmado | Referencia secundaria |
+| `Kiky__Kushida_Anime_Appearance.webp` | Hoja de personaje con cuerpo completo y expresiones; parece material de diseño del anime, pero la procedencia del archivo no está acreditada | Referencia principal provisional |
 
-## 5. Criterio de selección para Illustrator y After Effects
+### Referencia oficial verificable
+- Hoja oficial de personaje, temporada 1: https://you-zitsu.com/1st/assets/character/3.png
+- Perfil oficial japonés: https://you-zitsu.com/1st/character/
+- Perfil de personaje en la temporada 3, que describe su fachada y su pasado: https://you-zitsu.com/3rd/character.html
 
-1. Mantener un mismo diseño visual por personaje; no mezclar fan art, capturas del anime y arte de novela en una misma ficha como si fueran una sola versión oficial.
-2. Priorizar las hojas oficiales de personaje para recortes y poses de referencia.
-3. Usar fragmentos del anime proporcionados por el usuario para el movimiento real, expresiones y escenarios.
-4. Usar las ilustraciones de origen desconocido solo como referencia de composición hasta identificar al artista y la licencia.
-5. Preparar capas propias: personaje recortado, fondo, sombra, tarjeta, nombre, gráficos y elementos de interfaz.
-6. Para movimiento realista, combinar clips del anime con parallax 2.5D y movimientos sutiles del personaje recortado. No prometer animación facial completa desde una imagen plana.
+**Recomendación:** conservar la sonrisa y la pose amable para la primera aparición; utilizar un recorte de expresión seria o un fragmento de anime para el contraste. No hacer una transformación exagerada de “buena a mala”; el punto narrativo es que Ayanokōji descubre una cara que ella oculta.
 
-## 6. Derechos y respaldo
+## 5. Kakeru Ryuen — rival de Clase C (material recibido)
 
-Este repositorio es público. Los archivos binarios recibidos no se copian a GitHub porque su titularidad/licencia no está acreditada. Se guarda este inventario, las referencias oficiales y las URLs de origen. Los materiales oficiales de anime y las ilustraciones siguen protegidos por derechos de autor; su disponibilidad en una web oficial no equivale a permiso de reutilización. Las imágenes de fans no se presentarán como oficiales.
+**Función narrativa:** representar el liderazgo por miedo, la presión y la rivalidad estratégica con Ayanokōji. Es el antagonista visual de la secuencia de confrontación, no el narrador.
+
+### Archivos recibidos del usuario
+| Archivo | Evaluación inicial | Decisión |
+|---|---|---|
+| `images (12).jpg` | Retrato de Ryuen en un pasillo; origen no confirmado | Referencia de escenario/pose |
+| `images (11).jpg` | Retrato de Ryuen; origen no confirmado | Referencia secundaria |
+| `images (10).jpg` | Ryuen de cuerpo completo; origen no confirmado | Referencia secundaria |
+| `a1570d6db07902efe3acc87cf211c736.webp` | Hoja de personaje con vistas y expresiones; parece material de diseño del anime, pero la procedencia del archivo no está acreditada | Referencia principal provisional |
+| `images (9).jpg` | Hoja/recorte de Ryuen con expresiones; origen no confirmado | Referencia secundaria |
+| `a1570d6db07902efe3acc87cf211c736.webp` (segunda carga) | Duplicado del archivo anterior | No duplicar en producción |
+
+### Referencia oficial verificable
+- Hoja oficial de personaje, temporada 1: https://you-zitsu.com/1st/assets/character/41.png
+- Perfil oficial de la temporada 2: https://you-zitsu.com/2nd/character.html
+- Ilustración oficial de personaje en la web de MF Bunko J (Year 2): https://youkosozitsuryoku-2nd.com/assets/img/character/ryuuen%402x.png
+
+**Recomendación:** usar la hoja oficial como modelo consistente. Para la escena de la pelea, combinar el fragmento del anime con el recorte de Ryuen en primer plano; no intentar simular una pelea animando una ilustración fija.
+
+## 6. Personajes opcionales
+- **Kei Karuizawa:** puede aparecer en el bloque de la temporada 2 para contextualizar la vulnerabilidad que Ryuen intenta explotar. No será uno de los cuatro protagonistas de la infografía.
+- **Mio Ibuki:** aparición breve opcional en el conflicto con Ryuen, si el montaje necesita explicar que Ayanokōji se enfrenta a más de un adversario.
+
+## 7. Criterio de producción
+- Ayanokōji: guía visual.
+- Horikita: ambición y Clase D.
+- Kushida: máscara social y revelación.
+- Ryuen: miedo, rivalidad y confrontación.
+- Karuizawa e Ibuki: apariciones contextuales, no fichas principales.
+
+No mezclar fan art y diseños oficiales como si fueran una misma hoja de modelo. Para la producción, preferir las hojas oficiales enlazadas arriba y los clips de los episodios suministrados por el usuario. Las imágenes de procedencia desconocida se mantienen solo como referencia hasta verificar al artista y los derechos.
