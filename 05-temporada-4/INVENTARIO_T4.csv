@@ -1,7 +1,7 @@
 episodio;archivo_recibido;duracion;resolucion;fps;codec_video;pixel_format;codec_audio;tamano_MB;estado
 01;Classroom T4-1.mp4;23:40;1920x1080;23.976;H.264;yuv420p;AAC;209.7;Recibido; primera pasada visual completada
 02;Classroom T4-2.mp4;23:40;1280x720;23.976;H.264;yuv420p10le;AAC;115.9;Recibido; primera pasada visual completada
-03;;;;;;;;;No recibido; pendiente
+03;Classroom T4-3 (1).mp4;23:40;1280x720;23.976;H.264;yuv420p10le;AAC;133.2;Recibido; primera revisión visual pendiente
 04;Classroom T4-4.mp4;23:40;1280x720;23.976;H.264;yuv420p10le;AAC;120.9;Recibido; primera pasada visual completada
 05;Classroom T4-5.mp4;23:40;1280x720;23.976;H.264;yuv420p10le;AAC;114.1;Recibido; primera pasada visual completada
 06;Classroom T4-6.mp4;23:40;1280x720;23.976;H.264;yuv420p;AAC;102.6;Recibido; primera pasada visual completada
