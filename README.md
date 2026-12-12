@@ -25,6 +25,8 @@ Estudiar primero el material disponible (anime, novela ligera, manga, autor e il
 - **Autor e ilustrador:** banco inicial de entrevistas, publicaciones, imágenes de referencia y videos oficiales en `07-autor-e-ilustrador/RECURSOS_PARA_VIDEO.md`.
 - **Logos y personajes:** imágenes de Ayanokoji, Horikita, Kushida y Ryuen catalogadas; consultar `08-personajes-e-ilustraciones/INVENTARIO_VISUAL_INICIAL.md`.
 - **Galería visual web:** enlaces directos a hojas oficiales, renders T4, key visuals, Art Works 4, fotos de eventos, PVs y stock; consultar `08-personajes-e-ilustraciones/GALERIA_VISUAL_OFICIAL.md` y `INVENTARIO_VISUAL_WEB.csv`.
+- **Análisis de los ejemplos del profesor:** Bluey (dato + imagen + ritmo), 20th Century Boys (viñetas + montaje), Toulouse-Lautrec (color + tipografía) y flujo de After Effects; consultar `01-documentacion/ANALISIS_REFERENCIAS_PROFESOR.md`.
+- **Dirección de voz:** narrador original inspirado en la actitud reservada de Ayanokoji, sin clonar al actor; consultar `09-after-effects-premiere/DIRECCION_VOZ_AYANOKOJI.md`.
 - **Escenas clave:** revelación de Kushida (T1 E03) y confrontación Ayanokoji–Ryuen (T2 E12), con clips oficiales y ventanas de tiempo pendientes/de referencia; consultar `08-personajes-e-ilustraciones/ESCENAS_CLAVE_KUSHIDA_RYUEN.md`.
 - **Tomas de stock:** selección inicial de clips Pexels para ajedrez, pasillos y transición urbana; consultar `08-personajes-e-ilustraciones/REFERENCIAS_STOCK_VIDEO.md`.
 
