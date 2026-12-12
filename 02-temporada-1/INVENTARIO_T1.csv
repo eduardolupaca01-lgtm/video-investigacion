@@ -1,13 +1,13 @@
-episodio,archivo,duracion_aprox,resolucion,fps,tamano_mb,estado
-01,414_1_DUB.mp4,24:00,1920x1080,24,106.0,Recibido; análisis de escenas pendiente
-02,414_2_DUB.mp4,24:00,1920x1080,24,86.2,Recibido; análisis de escenas pendiente
-03,414_3_DUB.mp4,24:00,1920x1080,24,95.7,Recibido; análisis de escenas pendiente
-04,414_4_DUB.mp4,24:00,1920x1080,24,113.8,Recibido; análisis de escenas pendiente
-05,414_5_DUB.mp4,24:03,1920x1080,24,87.8,Recibido; análisis de escenas pendiente
-06,414_6_DUB.mp4,24:00,1920x1080,24,108.6,Recibido; análisis de escenas pendiente
-07,414_7_DUB.mp4,24:00,1920x1080,24,111.8,Recibido; análisis de escenas pendiente
-08,414_8_DUB.mp4,24:00,1920x1080,24,103.2,Recibido; análisis de escenas pendiente
-09,414_9_DUB.mp4,24:00,1920x1080,24,74.9,Recibido; análisis de escenas pendiente
-10,414_10_DUB.mp4,24:00,1920x1080,24,94.0,Recibido; análisis de escenas pendiente
-11,414_11_DUB.mp4,24:00,1920x1080,24,117.8,Recibido; análisis de escenas pendiente
-12,414_12_DUB.mp4,24:00,1920x1080,24,81.6,Recibido; análisis de escenas pendiente
+"episodio","archivo","duracion","codec_video","resolucion","fps","pixel_format","audio","tamano_MB","estado"
+"01","Elites1 - 01.mp4","24:00","H.264","1920x1080","24000/1001","yuv420p","AAC","171.0","Recibido; primera pasada visual completada"
+"02","Elites1 - 02.mp4","24:00","H.264","1920x1080","24000/1001","yuv420p","AAC","138.0","Recibido; primera pasada visual completada"
+"03","Elites1 - 03.mp4","24:00","H.264","1920x1080","24000/1001","yuv420p","AAC","153.1","Recibido; primera pasada visual completada"
+"04","Elites1 - 04.mp4","24:00","H.264","1920x1080","24000/1001","yuv420p","AAC","176.8","Recibido; primera pasada visual completada"
+"05","Elites1 - 05.mp4","24:03","H.264","1920x1080","24000/1001","yuv420p","AAC","142.2","Recibido; primera pasada visual completada"
+"06","Elites1 - 06.mp4","24:00","H.264","1920x1080","24000/1001","yuv420p","AAC","159.1","Recibido; primera pasada visual completada"
+"07","Elites1 - 07.mp4","24:00","H.264","1920x1080","24000/1001","yuv420p","AAC","165.1","Recibido; primera pasada visual completada"
+"08","Elites1 - 08.mp4","24:00","H.264","1920x1080","24000/1001","yuv420p","AAC","162.6","Recibido; primera pasada visual completada"
+"09","Elites1 - 09.mp4","24:00","H.264","1920x1080","24000/1001","yuv420p","AAC","139.5","Recibido; primera pasada visual completada"
+"10","Elites1 - 10.mp4","24:00","H.264","1920x1080","24000/1001","yuv420p","AAC","153.5","Recibido; primera pasada visual completada"
+"11","Elites1 - 11.mp4","24:00","H.264","1920x1080","24000/1001","yuv420p","AAC","175.0","Recibido; primera pasada visual completada"
+"12","Elites1 - 12.mp4","24:00","H.264","1920x1080","24000/1001","yuv420p","AAC","131.9","Recibido; primera pasada visual completada"
