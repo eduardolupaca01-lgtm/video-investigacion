@@ -1,0 +1,2 @@
+# Dirección visual V2
+No es una presentación de diapositivas. El anime es el plano principal; Illustrator aporta paneles manga recortados, recortes de personajes, logo, emblema y gráficos de apoyo. After Effects anima capas y monta clips reales de las cuatro temporadas. La voz explica; el texto en pantalla se limita a etiquetas, nombres y datos.
