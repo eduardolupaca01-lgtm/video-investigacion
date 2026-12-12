@@ -1,120 +1,104 @@
 #target illustrator
 (function () {
-    if (app.documents.length === 0) {
-        alert("Abre primero tu documento S01_INTRO de 1920 x 1080 px.");
+    var root = Folder.selectDialog("Selecciona la carpeta COTE_S01_INTRO_PACKAGE");
+    if (!root) return;
+    var logoFile = new File(root.fsName + "/Assets/01_Identidad/Logo_Classroom_of_the_Elite.webp");
+    var crestFile = new File(root.fsName + "/Assets/01_Identidad/Escudo_Escuela.webp");
+    var stillFile = new File(root.fsName + "/Assets/03_Anime_Stills/S01_Ayanokoji_Frame_T1E01_04m30.jpg");
+    if (!logoFile.exists || !crestFile.exists || !stillFile.exists) {
+        alert("Faltan recursos. Extrae el ZIP completo y vuelve a ejecutar.");
         return;
     }
-    var d = app.activeDocument;
-    var ab = d.artboards[d.artboards.getActiveArtboardIndex()].artboardRect;
-    var W = ab[2] - ab[0], H = ab[1] - ab[3];
-    var sx = W / 1920, sy = H / 1080;
-    if (Math.abs(W / H - 16 / 9) > 0.02) {
-        alert("El documento debe ser 16:9 (1920 x 1080 px).");
-        return;
-    }
-    function findLayer(n) {
-        for (var i = 0; i < d.layers.length; i++) if (d.layers[i].name === n) return d.layers[i];
-        return null;
-    }
-    if (findLayer("06_GRAFICOS")) {
-        alert("La base ya existe. No ejecuto otra vez para evitar duplicados.");
-        return;
-    }
-    function getLayer(n) {
-        var l = findLayer(n);
-        if (!l) { l = d.layers.add(); l.name = n; }
-        l.visible = true; l.locked = false;
-        return l;
-    }
-    function C(h) {
+    var doc = app.documents.add(DocumentColorSpace.RGB, 1920, 1080);
+    doc.rulerUnits = RulerUnits.Pixels;
+    var H = 1080;
+    function color(h) {
         var c = new RGBColor();
         c.red = parseInt(h.substr(1,2),16);
         c.green = parseInt(h.substr(3,2),16);
         c.blue = parseInt(h.substr(5,2),16);
         return c;
     }
-    function R(l,x,y,w,h,fill,stroke,sw,n) {
-        var p = l.pathItems.rectangle(ab[1]-y*sy,ab[0]+x*sx,w*sx,h*sy);
-        p.name=n; p.filled=!!fill; if(fill)p.fillColor=C(fill);
-        p.stroked=!!stroke; if(stroke){p.strokeColor=C(stroke);p.strokeWidth=(sw||1)*sx;}
+    function makeLayer(n) { var l = doc.layers.add(); l.name = n; return l; }
+    function rect(l,x,y,w,h,fill,stroke,sw,n,opacity) {
+        var p = l.pathItems.rectangle(H-y,x,w,h);
+        p.name=n; p.filled=!!fill;
+        if(fill) p.fillColor=color(fill);
+        p.stroked=!!stroke;
+        if(stroke){p.strokeColor=color(stroke);p.strokeWidth=sw||1;}
+        if(opacity!==undefined) p.opacity=opacity;
         return p;
     }
-    function RR(l,x,y,w,h,rad,fill,stroke,sw,n) {
-        var r=rad*sx;
-        var p=l.pathItems.roundedRectangle(ab[1]-y*sy,ab[0]+x*sx,w*sx,h*sy,r,r);
-        p.name=n; p.filled=!!fill; if(fill)p.fillColor=C(fill);
-        p.stroked=!!stroke; if(stroke){p.strokeColor=C(stroke);p.strokeWidth=(sw||1)*sx;}
+    function rounded(l,x,y,w,h,r,fill,stroke,sw,n) {
+        var p=l.pathItems.roundedRectangle(H-y,x,w,h,r,r);
+        p.name=n; p.filled=!!fill;
+        if(fill)p.fillColor=color(fill);
+        p.stroked=!!stroke;
+        if(stroke){p.strokeColor=color(stroke);p.strokeWidth=sw||1;}
         return p;
     }
-    function L(l,x1,y1,x2,y2,color,width,n) {
+    function line(l,x1,y1,x2,y2,c,w,n) {
         var p=l.pathItems.add();
-        p.setEntirePath([[ab[0]+x1*sx,ab[1]-y1*sy],[ab[0]+x2*sx,ab[1]-y2*sy]]);
-        p.name=n;p.filled=false;p.stroked=true;p.strokeColor=C(color);p.strokeWidth=width*sx;
+        p.setEntirePath([[x1,H-y1],[x2,H-y2]]);
+        p.name=n;p.filled=false;p.stroked=true;p.strokeColor=color(c);p.strokeWidth=w;
         return p;
     }
-    function T(l,s,x,y,size,color,font,n) {
-        var t=l.textFrames.add();t.contents=s;t.position=[ab[0]+x*sx,ab[1]-y*sy];t.name=n;
-        var a=t.textRange.characterAttributes;a.size=size*sy;a.fillColor=C(color);
-        try{a.textFont=app.textFonts.getByName(font||"Arial-BoldMT");}catch(e){try{a.textFont=app.textFonts.getByName("ArialMT");}catch(e2){}}
-        try{a.leading=size*sy*1.15;}catch(e3){}
-        try{t.textRange.paragraphAttributes.justification=Justification.LEFT;}catch(e4){}
+    function text(l,s,x,y,size,c,font,n,tracking) {
+        var t=l.textFrames.add();t.contents=s;t.position=[x,H-y];t.name=n;
+        var a=t.textRange.characterAttributes;a.size=size;a.fillColor=color(c);
+        try{a.textFont=app.textFonts.getByName(font||"Arial-BoldMT");}
+        catch(e){try{a.textFont=app.textFonts.getByName("ArialMT");}catch(e2){}}
+        try{a.tracking=tracking||0;}catch(e3){}
         return t;
     }
-
-    // Reuse the empty default layer as the background layer.
-    var bg=findLayer("01_FONDO");
-    if(!bg && d.layers.length===1 && d.layers[0].pageItems.length===0){bg=d.layers[0];bg.name="01_FONDO";}
-    if(!bg) bg=getLayer("01_FONDO");
-    var emblem=getLayer("02_EMBLEMA");
-    var character=getLayer("03_PERSONAJE");
-    var logo=getLayer("04_LOGO");
-    var titles=getLayer("05_TEXTO");
-    var gfx=getLayer("06_GRAFICOS");
-
-    var NAVY="#0A0E18", PANEL="#151C2B", PINK="#D51B63", RED="#9E1748";
-    var WHITE="#F4F2EF", MUTED="#AAB3C2", GOLD="#D6B56D", GRID="#263044";
-
-    // Background and frame.
-    R(bg,0,0,1920,1080,NAVY,null,0,"BG_BASE");
-    R(bg,0,0,18,1080,PINK,null,0,"BG_ACCENT");
-    R(bg,78,70,1760,940,null,"#30394B",1,"BG_FRAME");
-    L(bg,100,180,1820,180,GRID,1,"BG_TOP_RULE");
-    L(bg,100,930,1820,930,GRID,1,"BG_BOTTOM_RULE");
-    L(bg,1010,210,1010,900,GRID,1,"BG_DIVIDER");
-
-    // Placeholder for school crest.
-    RR(emblem,125,225,230,245,12,PANEL,GOLD,2,"TEMP_EMBLEM_FRAME");
-    T(emblem,"COLOCA AQUI",157,330,22,GOLD,"Arial-BoldMT","TEMP_EMBLEM_LABEL");
-    T(emblem,"EL ESCUDO PNG",154,365,18,WHITE,"Arial-BoldMT","TEMP_EMBLEM_LABEL_2");
-    T(emblem,"Reemplaza este recuadro",145,420,13,MUTED,"ArialMT","TEMP_EMBLEM_NOTE");
-
-    // Placeholder for Ayanokoji.
-    RR(character,1120,205,610,680,18,PANEL,"#46536A",2,"TEMP_CHARACTER_FRAME");
-    L(character,1160,250,1690,250,"#46536A",1,"TEMP_CHARACTER_RULE");
-    T(character,"PERSONAJE PRINCIPAL",1170,300,20,GOLD,"Arial-BoldMT","TEMP_CHARACTER_HEADER");
-    T(character,"AYANOKOJI",1170,365,46,WHITE,"Arial-BoldMT","TEMP_CHARACTER_NAME");
-    T(character,"COLOCA AQUI EL PNG",1170,770,23,MUTED,"Arial-BoldMT","TEMP_CHARACTER_LABEL");
-    T(character,"Pose de cuerpo completo o medio cuerpo",1170,815,15,MUTED,"ArialMT","TEMP_CHARACTER_NOTE");
-
-    // Placeholder for title logo.
-    RR(logo,125,85,700,145,10,PANEL,PINK,2,"TEMP_LOGO_FRAME");
-    T(logo,"COLOCA AQUI EL LOGO",165,160,29,WHITE,"Arial-BoldMT","TEMP_LOGO_LABEL");
-    T(logo,"CLASSROOM OF THE ELITE",165,195,16,MUTED,"ArialMT","TEMP_LOGO_NOTE");
-
-    // Main title.
-    T(titles,"UNA ESCUELA.",135,555,76,WHITE,"Arial-BoldMT","TXT_LINE_1");
-    T(titles,"CUATRO CLASES.",135,655,76,WHITE,"Arial-BoldMT","TXT_LINE_2");
-    T(titles,"UNA COMPETENCIA.",135,755,76,PINK,"Arial-BoldMT","TXT_LINE_3");
-    T(titles,"UNA HISTORIA DE INTELIGENCIA, PODER Y ESTRATEGIA.",140,835,21,MUTED,"ArialMT","TXT_SUBTITLE");
-
-    // Motion-graphics labels.
-    RR(gfx,135,260,390,42,8,RED,null,0,"TAG_TOP");
-    T(gfx,"ARCHIVO ESCOLAR / INTRODUCCION",155,289,16,WHITE,"Arial-BoldMT","TAG_TOP_TEXT");
-    T(gfx,"S01 / 00:00—00:07",1510,125,17,GOLD,"Arial-BoldMT","TAG_TIME");
-    L(gfx,135,875,900,875,PINK,3,"ACCENT_BOTTOM");
-    T(gfx,"INFOGRAFIA AUDIOVISUAL",135,975,15,MUTED,"Arial-BoldMT","FOOTER_LEFT");
-    T(gfx,"CLASSROOM OF THE ELITE",1480,975,15,MUTED,"ArialMT","FOOTER_RIGHT");
-
-    bg.locked=true;
-    alert("Base S01_INTRO creada. Coloca los PNG del escudo, Ayanokoji y logo en sus capas. Oculta los objetos TEMP_ al reemplazarlos.");
+    function place(l,f,x,y,w,h,n) {
+        var p=l.placedItems.add();p.file=f;p.width=w;p.height=h;p.position=[x,H-y];p.name=n;
+        try{p.embed();}catch(e){}
+        return p;
+    }
+    var bg=makeLayer("01_BG_BASE");
+    rect(bg,0,0,1920,1080,"#090D17",null,0,"BG_NAVY");
+    var still=makeLayer("02_VIDEO_STILL");
+    place(still,stillFile,1060,0,860,1080,"AYANOKOJI_STILL_T1E01");
+    var frame=makeLayer("03_FRAME_ACCENTS");
+    rect(frame,22,22,17,1036,"#DA1964",null,0,"PINK_LEFT_STRIPE");
+    rect(frame,22,22,1876,1036,null,"#374153",2,"OUTER_FRAME");
+    line(frame,96,250,1005,250,"#2F3A4D",2,"TOP_RULE");
+    line(frame,96,955,1820,955,"#2F3A4D",2,"BOTTOM_RULE");
+    var emblem=makeLayer("04_EMBLEMA");
+    rounded(emblem,1738,58,138,146,18,"#F5F5F2","#D6B56D",2,"EMBLEM_TILE");
+    place(emblem,crestFile,1751,70,112,120,"SCHOOL_CREST");
+    var logo=makeLayer("05_LOGO");
+    place(logo,logoFile,100,72,620,105,"COTE_LOGO");
+    var titles=makeLayer("06_TITULOS");
+    rounded(titles,102,285,388,45,8,"#9E1748",null,0,"TAG_PILL");
+    text(titles,"EXPEDIENTE 001 / PRESENTACIÓN",122,315,18,"#F6F5F2","Arial-BoldMT","TAG_TEXT",20);
+    text(titles,"TOKYO METROPOLITAN",1030,86,18,"#EBEBEB","ArialMT","SCHOOL_NAME_1",25);
+    text(titles,"ADVANCED NURTURING HIGH SCHOOL",1030,111,18,"#CDD3DD","ArialMT","SCHOOL_NAME_2",15);
+    text(titles,"UNA ESCUELA.",100,465,76,"#F6F5F2","Arial-BoldMT","TITLE_1",0);
+    text(titles,"CUATRO CLASES.",100,565,76,"#F6F5F2","Arial-BoldMT","TITLE_2",0);
+    text(titles,"UNA COMPETENCIA.",100,665,76,"#DA1964","Arial-BoldMT","TITLE_3",0);
+    text(titles,"Un sistema donde cada decisión puede cambiar",105,730,28,"#B0B9C6","ArialMT","SUBTITLE_1",0);
+    text(titles,"tu posición.",105,770,28,"#B0B9C6","ArialMT","SUBTITLE_2",0);
+    var graphics=makeLayer("07_GRAFICOS");
+    var letters=["A","B","C","D"];
+    for(var i=0;i<4;i++){
+        var x=105+i*196;
+        rounded(graphics,x,825,178,90,12,"#141C2B","#475469",2,"CLASS_"+letters[i]);
+        text(graphics,"CLASE "+letters[i],x+20,855,16,"#D6B56D","Arial-BoldMT","CLASS_LABEL_"+letters[i],0);
+        text(graphics,letters[i],x+20,900,44,letters[i]==="D"?"#DA1964":"#F6F5F2","Arial-BoldMT","CLASS_LETTER_"+letters[i],0);
+    }
+    rounded(graphics,1110,870,665,64,10,"#090D17","#D6B56D",1,"CHARACTER_TAG");
+    text(graphics,"KIYOTAKA AYANOKOJI",1135,898,25,"#F6F5F2","Arial-BoldMT","CHARACTER_NAME",10);
+    text(graphics,"OBSERVAR / ANALIZAR / ANTICIPAR",1137,922,16,"#D6B56D","ArialMT","CHARACTER_MOTTO",20);
+    text(graphics,"CLASSROOM OF THE ELITE • INFOGRAFÍA AUDIOVISUAL",105,985,16,"#B0B9C6","ArialMT","FOOTER_LEFT",15);
+    text(graphics,"S01 / 00:00–00:07",1620,985,16,"#D6B56D","ArialMT","FOOTER_RIGHT",10);
+    var out=new Folder(root.fsName+"/Illustrator");
+    if(!out.exists)out.create();
+    var saveFile=new File(out.fsName+"/S01_INTRO.ai");
+    var options=new IllustratorSaveOptions();
+    options.pdfCompatible=true;
+    options.embedICCProfile=true;
+    doc.saveAs(saveFile,options);
+    alert("S01_INTRO.ai creado con los recursos colocados automáticamente y capas separadas. No necesitas arrastrar imágenes manualmente.");
 })();
