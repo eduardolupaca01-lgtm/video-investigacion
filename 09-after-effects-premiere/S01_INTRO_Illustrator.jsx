@@ -2,8 +2,8 @@
 (function () {
     var root = Folder.selectDialog("Selecciona la carpeta COTE_S01_INTRO_PACKAGE");
     if (!root) return;
-    var logoFile = new File(root.fsName + "/Assets/01_Identidad/Logo_Classroom_of_the_Elite.webp");
-    var crestFile = new File(root.fsName + "/Assets/01_Identidad/Escudo_Escuela.webp");
+    var logoFile = new File(root.fsName + "/Assets/01_Identidad/Logo_Classroom_of_the_Elite.png");
+    var crestFile = new File(root.fsName + "/Assets/01_Identidad/Escudo_Escuela.png");
     var stillFile = new File(root.fsName + "/Assets/03_Anime_Stills/S01_Ayanokoji_Frame_T1E01_04m30.jpg");
     if (!logoFile.exists || !crestFile.exists || !stillFile.exists) {
         alert("Faltan recursos. Extrae el ZIP completo y vuelve a ejecutar.");
