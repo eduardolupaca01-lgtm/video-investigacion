@@ -1,0 +1,17 @@
+episodio;archivo_recibido;duracion;resolucion;fps;codec_video;pixel_format;codec_audio;tamano_MB;estado
+01;Classroom T4-1.mp4;23:40;1920x1080;23.976;H.264;yuv420p;AAC;209.7;Recibido; primera pasada visual completada
+02;Classroom T4-2.mp4;23:40;1280x720;23.976;H.264;yuv420p10le;AAC;115.9;Recibido; primera pasada visual completada
+03;;;;;;;;;No recibido; pendiente
+04;Classroom T4-4.mp4;23:40;1280x720;23.976;H.264;yuv420p10le;AAC;120.9;Recibido; primera pasada visual completada
+05;Classroom T4-5.mp4;23:40;1280x720;23.976;H.264;yuv420p10le;AAC;114.1;Recibido; primera pasada visual completada
+06;Classroom T4-6.mp4;23:40;1280x720;23.976;H.264;yuv420p;AAC;102.6;Recibido; primera pasada visual completada
+07;Classroom T4-7.mp4;23:40;1280x720;23.976;H.264;yuv420p;AAC;94.1;Recibido; primera pasada visual completada
+08;Classroom T4-8.mp4;23:40;1920x1080;23.976;H.264;yuv420p;AAC;136.6;Recibido; primera pasada visual completada
+09;Classroom T4-9.mp4;23:40;1280x720;23.976;H.264;yuv420p;AAC;98.6;Recibido; primera pasada visual completada
+10;Classroom T4-10.mp4;23:40;1280x720;23.976;H.264;yuv420p;AAC;109.3;Recibido; primera pasada visual completada
+11;Classroom T4-11.mp4;23:40;1920x1080;23.976;H.264;yuv420p;AAC;149.5;Recibido; primera pasada visual completada
+12;Classroom T4-12.mp4;23:40;1280x720;23.976;H.264;yuv420p;AAC;100.4;Recibido; primera pasada visual completada
+13;Classroom T4-13.mp4;23:40;1280x720;23.976;H.264;yuv420p;AAC;114.2;Recibido; primera pasada visual completada
+14;Classroom T4-14.mp4;23:40;1280x720;23.976;H.264;yuv420p;AAC;116.0;Recibido; primera pasada visual completada
+15;Classroom T4-15.mp4;23:40;1920x1080;23.976;H.264;yuv420p;AAC;159.8;Recibido; primera pasada visual completada
+16;Classroom T4-16.mp4;23:50;1920x1080;23.976;H.264;yuv420p;AAC;156.9;Recibido; primera pasada visual completada
