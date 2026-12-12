@@ -24,6 +24,7 @@ Estudiar primero el material disponible (anime, novela ligera, manga, autor e il
 - **Temporada 4:** 16/16 episodios recibidos. La primera pasada visual de los 15 episodios anteriores está completada; el episodio 03 se recibió el 12-12-2026 y queda pendiente de revisión visual. Consultar `05-temporada-4/`.
 - **Autor e ilustrador:** banco inicial de entrevistas, publicaciones, imágenes de referencia y videos oficiales en `07-autor-e-ilustrador/RECURSOS_PARA_VIDEO.md`.
 - **Logos y personajes:** imágenes de Ayanokoji, Horikita, Kushida y Ryuen catalogadas; consultar `08-personajes-e-ilustraciones/INVENTARIO_VISUAL_INICIAL.md`.
+- **Galería visual web:** enlaces directos a hojas oficiales, renders T4, key visuals, Art Works 4, fotos de eventos, PVs y stock; consultar `08-personajes-e-ilustraciones/GALERIA_VISUAL_OFICIAL.md` y `INVENTARIO_VISUAL_WEB.csv`.
 - **Escenas clave:** revelación de Kushida (T1 E03) y confrontación Ayanokoji–Ryuen (T2 E12), con clips oficiales y ventanas de tiempo pendientes/de referencia; consultar `08-personajes-e-ilustraciones/ESCENAS_CLAVE_KUSHIDA_RYUEN.md`.
 - **Tomas de stock:** selección inicial de clips Pexels para ajedrez, pasillos y transición urbana; consultar `08-personajes-e-ilustraciones/REFERENCIAS_STOCK_VIDEO.md`.
 
