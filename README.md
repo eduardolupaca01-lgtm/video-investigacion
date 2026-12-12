@@ -24,6 +24,7 @@ Estudiar primero el material disponible (anime, novela ligera, manga, autor e il
 - **Temporada 4:** 16/16 episodios recibidos. La primera pasada visual de los 15 episodios anteriores está completada; el episodio 03 se recibió el 12-12-2026 y queda pendiente de revisión visual. Consultar `05-temporada-4/`.
 - **Autor e ilustrador:** banco inicial de entrevistas, publicaciones, imágenes de referencia y videos oficiales en `07-autor-e-ilustrador/RECURSOS_PARA_VIDEO.md`.
 - **Logos y personajes:** primera entrega de imágenes recibida; consultar `08-personajes-e-ilustraciones/INVENTARIO_VISUAL_INICIAL.md`.
+- **Tomas de stock:** selección inicial de clips Pexels para ajedrez, pasillos y transición urbana; consultar `08-personajes-e-ilustraciones/REFERENCIAS_STOCK_VIDEO.md`.
 
 ## Novela ligera y manga
 - **Novela ligera:** 35 registros PDF (novelas, relatos extra y precuela), con 10.056 páginas consignadas en el inventario.
