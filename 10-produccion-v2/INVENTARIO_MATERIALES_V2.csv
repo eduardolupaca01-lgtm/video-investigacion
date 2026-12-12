@@ -1,6 +1,8 @@
-CATEGORIA;RESUMEN;CANTIDAD
-CLIPS_ANIME;Fragmentos seleccionados de temporadas 1 a 4;24
-PERSONAJES;Imágenes de referencia enviadas por el usuario;25
-MANGA;Paneles/crops extraídos de PDFs del usuario;26
-NOVELA;Portadas e ilustraciones interiores extraídas de PDFs;7
-IDENTIDAD;Logo y emblema;2
+CATEGORIA;RESUMEN;CANTIDAD;NOTA
+CLIPS_ANIME;Fragmentos de temporadas 1 a 4;24;1920x1080, 24 fps, sin audio
+EPISODIOS_ORIGINALES;Episodios fuente catalogados;54;12 T1, 13 T2, 13 T3, 16 T4
+PERSONAJES;Imágenes de referencia enviadas por el usuario;25;Ayanokoji, Horikita, Kushida y Ryuen
+MANGA;Paneles recortados de PDFs proporcionados;25;Cinco PDFs diferentes
+RECORTE_VIDEO;Ampliación de pantalla real del teléfono;1;T1 E01 08:28-08:33
+NOVELA;Portada e ilustraciones interiores;7;Volúmenes 1, 2, 3, 6, 8 y 10
+IDENTIDAD;Logo y emblema;2;Convertidos a PNG
