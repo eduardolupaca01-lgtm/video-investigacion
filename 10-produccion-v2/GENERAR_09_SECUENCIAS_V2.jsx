@@ -1,1 +1,0 @@
-# The full script is included in the downloadable COTE_BIBLIOTECA_SECUENCIAS_V2.zip package. See local package path 01_ILLUSTRATOR/GENERAR_09_SECUENCIAS_V2.jsx.
