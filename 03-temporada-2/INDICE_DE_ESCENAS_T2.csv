@@ -1,0 +1,39 @@
+episodio;inicio_aprox;fin_aprox;escena_observada;utilidad_potencial;prioridad;precision
+01;00:04:00;00:04:30;Comedor y espacios del crucero;Establecer el escenario;Alta;Muestreo visual cada 10 s
+01;00:04:20;00:04:50;Aviso escolar y puerta de camarote 504;Transición a reglas del examen;Alta;Muestreo visual cada 10 s
+01;00:05:00;00:05:30;Reunión de estudiantes en sala;Contexto de examen grupal;Alta;Muestreo visual cada 10 s
+01;00:05:40;00:08:10;Diagramas de grupos, planetas, VIP y puntos;Explicar examen mediante gráficos;Máxima;Muestreo visual cada 10 s
+02;00:06:00;00:07:30;Encuentro nocturno Ayanokōji-Ryūen;Rivalidad y tensión;Alta;Muestreo visual cada 30 s
+02;00:12:30;00:15:00;Karuizawa y conversaciones entre estudiantes;Contexto de personaje y relaciones;Media;Muestreo visual cada 30 s
+02;00:17:00;00:19:00;Reunión y conversación grupal;Estrategia colectiva;Media;Muestreo visual cada 30 s
+03;00:04:00;00:11:30;Presión de estudiantes de Clase C sobre Karuizawa y observación/intervención de Ayanokōji;Conflicto psicológico y vulnerabilidad;Muy alta;Muestreo visual denso cada 10 s
+03;00:12:30;00:15:00;Regreso a contexto escolar y conversaciones;Contraste tras la secuencia intensa;Media;Muestreo visual cada 10 s
+04;00:03:00;00:06:00;Aula y conversaciones de preparación;Presentar organización de clase;Media;Muestreo visual cada 30 s
+04;00:15:00;00:19:00;Instalaciones deportivas, selección y cronómetro;Explicar preparación del festival;Alta;Muestreo visual cada 30 s
+05;00:05:00;00:08:30;Campo deportivo y equipos;Competencia física;Muy alta;Muestreo visual cada 30 s
+05;00:08:30;00:11:30;Carreras y reacciones;Montaje dinámico y resultados;Muy alta;Muestreo visual cada 30 s
+05;00:15:00;00:19:00;Ayanokōji, Horikita y conversaciones;Relaciones y estrategia;Alta;Muestreo visual cada 30 s
+06;00:05:00;00:08:00;Equipos en campo;Competencia y equipos;Alta;Muestreo visual cada 30 s
+06;00:08:00;00:12:00;Carreras, pista y reacciones;Acción y ritmo;Muy alta;Muestreo visual cada 30 s
+06;00:15:00;00:20:00;Conversaciones y tensión entre estudiantes;Consecuencias del festival;Alta;Muestreo visual cada 30 s
+07;00:06:00;00:07:30;Conversaciones y escenas de aula;Contexto del examen;Media;Muestreo visual denso cada 10 s
+07;00:07:30;00:08:30;Diagrama A-B-C-D y emparejamientos;Gráfico para explicar Paper Shuffle;Máxima;Muestreo visual denso cada 10 s
+07;00:09:00;00:11:30;Aula preparada para examen y Horikita;Mostrar la prueba;Alta;Muestreo visual denso cada 10 s
+07;00:12:00;00:17:00;Conversaciones y reacciones;Relaciones y preparación;Media;Muestreo visual denso cada 10 s
+08;00:05:00;00:10:00;Biblioteca, pasillos y conversaciones;Contexto y estrategia;Media;Muestreo visual cada 30 s
+08;00:12:00;00:18:00;Reuniones y conversaciones nocturnas;Conflicto Horikita-Kushida;Alta;Muestreo visual cada 30 s
+09;00:06:00;00:12:00;Conversaciones entre estudiantes y clases;Cruce de estrategias;Media;Muestreo visual cada 30 s
+09;00:12:00;00:17:00;Reuniones y primeros planos;Preparación del examen;Alta;Muestreo visual cada 30 s
+09;00:18:00;00:21:00;Documentos, mensajes y conversaciones;Consecuencias/resultado;Media;Muestreo visual cada 30 s
+10;00:10:00;00:12:00;Biblioteca y transición a sala privada;Introducir misterio;Alta;Muestreo visual denso cada 10 s
+10;00:12:00;00:15:00;Conversación de Ayanokōji con figura adulta externa;Contexto del pasado y presión externa;Muy alta;Muestreo visual denso cada 10 s
+10;00:15:00;00:18:00;Primeros planos y documento relacionado con salida;Misterio y tensión;Muy alta;Muestreo visual denso cada 10 s
+11;00:10:00;00:12:00;Ryūen y estudiantes de Clase C en exterior;Amenaza y rivalidad;Alta;Muestreo visual denso cada 10 s
+11;00:12:00;00:15:00;Encuentros y tensión con otros estudiantes;Escalada del conflicto;Alta;Muestreo visual denso cada 10 s
+11;00:15:00;00:20:00;Escenas oscuras con Karuizawa y Ryūen;Suspense y preparación del clímax;Muy alta;Muestreo visual denso cada 10 s
+12;00:12:00;00:14:00;Siluetas y grupo en espacio oscuro;Preparar confrontación;Alta;Muestreo visual denso cada 10 s
+12;00:14:00;00:18:00;Intercambio de miradas y movimientos;Construcción de tensión;Muy alta;Muestreo visual denso cada 10 s
+12;00:18:00;00:22:00;Confrontación física y primeros planos;Clímax visual;Máxima;Muestreo visual denso cada 10 s
+13;00:12:00;00:14:00;Consecuencias y escenas de invierno;Transición tras el clímax;Alta;Muestreo visual denso cada 10 s
+13;00:14:00;00:17:00;Encuentros de Ayanokōji con otros estudiantes;Relaciones y contexto;Alta;Muestreo visual denso cada 10 s
+13;00:18:00;00:22:00;Escenas navideñas y conversaciones íntimas;Cierre emocional;Alta;Muestreo visual denso cada 10 s
